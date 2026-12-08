@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+
+    <color name="uteq_green">#0B7A3E</color>
+    <color name="uteq_green_dark">#145C38</color>
+    <color name="uteq_green_soft">#E7F2E8</color>
+    <color name="uteq_green_pale">#F3F8F3</color>
+    <color name="uteq_gold">#B09B00</color>
+    <color name="uteq_gold_soft">#F4E9B8</color>
+    <color name="uteq_ink">#1E2B23</color>
+    <color name="uteq_gray">#6D7B72</color>
+    <color name="uteq_gray_soft">#97A49B</color>
+    <color name="uteq_blue">#2F4BC7</color>
+    <color name="uteq_link">#3A35A8</color>
+    <color name="uteq_line">#E2E9E3</color>
+    <color name="uteq_red">#E2231A</color>
+</resources>
